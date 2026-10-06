@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧑🏻‍🎓 I'm currently a student in BTech 1st year<br> I'm Interested in Exploring Tech event's <br>Knowing Ai Tools & Real world Projects
+🧑🏻‍🎓 I'm currently a student in BTech 2nd year<br> I'm Interested in Exploring Tech event's <br>Knowing Ai Tools & Real world Projects
 
 
 ## 🌐 Socials:
